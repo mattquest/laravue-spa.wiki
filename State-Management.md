@@ -1,1 +1,1 @@
-Vuex is used by the core Laravue Spa components and you can add to the main store or add your own vuex modules here.
+Laravue's core components utilize Vuex for state management.  You can add to the main store or place optionally namespaced `modules` in it by simply adding the the store object defined in `/resources/js/store.js`
