@@ -4,7 +4,7 @@
 * fresh [laravel 6](https://laravel.com/docs/6.x/installation) project
 
 ### Install package with composer and publish assets
-
+- `cd` into your laravel project root directory
 - `composer require wheelmaker/laravue-spa`
 - `php artisan vendor:publish --tag=laravue-spa`
 
