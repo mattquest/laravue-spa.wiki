@@ -1,0 +1,1 @@
+Components included here are global to your project but don't affect any components imported from external libraries!  So if you need access to some method, data, etc, across multiple components you can safely add your mixin here.
