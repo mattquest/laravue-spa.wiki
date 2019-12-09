@@ -9,7 +9,13 @@ You should not edit any core components in the `/resources/js/laravue/coreCompon
 
 #### Routing:
 
-`Vue-Router` is used to handle routing, to add a component to the router, add the route info directly to your component as follows:
+To indicate that your component should be a main "route", define route data in the component as follows:
 
-
-
+    export default {
+      ...
+      route: {
+        name: "routeName"
+        path: "routePath"
+      }
+      ...
+    }
