@@ -13,6 +13,7 @@ To indicate that your component should be a main "route", define route data in t
 
     export default {
       ...
+      guest: true,  // route & component should be available to unauthorized visitors
       route: {
         name: "routeName"
         path: "routePath"
