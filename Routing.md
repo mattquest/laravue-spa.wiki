@@ -14,11 +14,11 @@ To indicate that your component should be a "route", define route data in the co
 #### The routeTo mixin:
 The `routeTo('name')` method is available to all of your components and can be called as follows:
 
-From a component:
+* from a component:
 
     <v-btn @click="routeTo('nameOfRoute')"> Click Here </v-btn>
 
-From a method: 
+* from a method: 
 
     export default {
       ...
