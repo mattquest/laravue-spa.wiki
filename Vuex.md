@@ -1,0 +1,1 @@
+Vuex is used by the core Laravue Spa components and you can add to the main store or add your own vuex modules here.
