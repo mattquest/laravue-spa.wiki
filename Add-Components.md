@@ -1,1 +1,1 @@
-add components
+Vue components should be added as single [file components](https://vuejs.org/v2/guide/single-file-components.html).
