@@ -1,7 +1,6 @@
 ### Prerequisites:
 
-* [node & npm](https://www.npmjs.com/get-npm) installed locally
-* fresh [laravel 6](https://laravel.com/docs/6.x/installation) project
+* [Node, NPM](https://www.npmjs.com/get-npm) and a fresh [Laravel 6](https://laravel.com/docs/6.x) project.
 
 ### Install package with composer and publish assets
 - `cd` into your laravel project root directory
