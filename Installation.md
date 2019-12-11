@@ -22,7 +22,6 @@
 
 - `composer require laravel/ui`
 - `php artisan ui:auth`
-- `php artisan migrate`
 
 ### Add laravue-spa npm package:
 
