@@ -27,7 +27,7 @@
 
 ### Add laravue-spa npm package:
 
-- `npm install laravue-spa-np`
+- `npm install laravue-spa`
 
 ### Install npm packages and compile for dev:
 
