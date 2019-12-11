@@ -5,3 +5,6 @@ Laravue Spa is designed to be flexible, lightweight and extensible.
 * the main vuex store is easily extended
 * routes and menu items are defined as properties of Vue components
 * "global scoped" mixins allow the placement of mixins on all project components without contaminating imported library components
+
+
+[demo install video](https://youtu.be/9_tPYRJg4Xg)
